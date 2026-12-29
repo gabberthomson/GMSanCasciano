@@ -1,0 +1,160 @@
+﻿GRAN MOTO SAN CASCIANO  /  GIOCATORE SINGOLO E MULTIPLAYER LOCALE
+
+Premi Gioca e attiva entrambi i controller premendo un tasto su ciascuno.
+
+Dopo il video scegli Niccolò, Lorenzo o Insieme. Usa le frecce o lo stick
+e conferma con Invio o A. Puoi anche fare clic sulla scelta.
+In pausa, Cambia giocatore o modalità riporta alla scelta e si riparte da casa.
+
+CASA / MOTOCROSS
+Fermati nel piazzale e premi Y. A piedi usa stick sinistro o WASD.
+Raggiungi la cross sotto la tettoia e premi Y. Per tornare alla stradale,
+rientra nel piazzale, scendi e premi Y vicino alla moto che avevi lasciato.
+La cross arriva a 120 km/h su asfalto e sterrato. Impenna prima di
+toccare un'auto per saltare. In volo tieni lo stick sinistro avanti o
+indietro per i loop, a destra o sinistra per le rotazioni orizzontali.
+Su tastiera usa le frecce. Rilascia quando la moto torna dritta.
+LB o L libera le mani, RB o R stacca i piedi. Puoi combinarli.
+
+LA BOTTE / MOTO D'ACQUA
+Apri la mappa con M o X e scegli La Botte - Moto d'acqua.
+Segui il sentiero fino al cartello a sud della cascata. Rallenta
+sotto i 20 km/h. Con la polizia alle calcagna devi prima seminarla.
+Premi A o Invio per scendere e raggiungere il pontile, B o Esc per restare.
+In acqua usa RT e LT per gas e retromarcia e lo stick sinistro per sterzare.
+In singolo puoi usare anche WASD o le frecce. B o Esc ti riporta alla moto.
+Il tratto navigabile arriva a circa 1,3 km a valle della cascata.
+Supera 18 km/h e premi A (Spazio) per saltare. LB o RB (L o R) fanno
+un 360 e Y un backflip. X avvia il salto con tuffo di prua. Puoi usarli anche appena stacchi dalla scia
+dell'altra moto. Attraversala di lato per ottenere più spinta.
+Insieme potete entrare in acqua separatamente, ognuno con il proprio pad.
+
+NICCOLÒ O LORENZO
+Un giocatore a schermo intero. Usa il controller o la tastiera.
+In moto usa le frecce o WASD, il mouse per la visuale e Spazio per le acrobazie.
+M apre la mappa, Y parla o rialza, Backspace torna a casa. Esc apre la pausa.
+Negli sport usa le frecce per muoverti, Invio o Spazio per A, Ctrl per B,
+X o Esc per uscire. Nel tennis mira con WASD. A basket usa Maiusc per il terzo
+tempo e F per schiacciare. Per lo skate usa R per RB, L per LB, Y per il grab.
+
+INSIEME
+Servono due controller con mappatura standard riconosciuti dal browser.
+Niccolò guida a sinistra e Lorenzo a destra. Se manca un controller il gioco
+attende. B o Esc torna alla scelta. Se si scollega un pad la partita si ferma
+fino alla riconnessione.
+
+IN MOTO
+RT e LT          Acceleratore, freno e retromarcia
+Stick sinistro   Sterzo, giù per impennare, su con LT per la superfrenata
+Stick destro     Visuale a 360 gradi, premi per guardare dietro
+X                Mappa personale. A imposta la meta, B chiude
+Y                Dialogo vicino a un pedone, altrimenti ripristino o rialzo
+Back             Ritorno a casa fuori dall'inseguimento
+Start            Pausa comune, impostazioni ed uscita
+
+Sulla mappa il quadratino colorato indica il compagno. Se la polizia lo
+avvista durante la fuga, il tempo aumenta di 30 secondi. Una volante sceglie
+chi seguire, due si separano. Dopo la cattura riparti nel posto più vicino
+tra casa e la Municipale di Via Cassia per Siena 3, con 24 secondi di tregua. In giro ci sono 12
+volanti. Prima di tagliare per i campi rallentano per 2 secondi.
+
+DIALOGHI
+Fermati vicino a un passante e premi Y. Scegli Ciao, poi Giochiamo a…
+per tennis e basket 3 contro 3. In Altri giochi trovi calcio e freestyle.
+Lo skate resta nel giardino di casa. Dopo Ciao puoi anche chiedere una
+curiosità storica. Chiedine un’altra o cambia zona per passare da San Casciano
+a Firenze, alla Toscana e all’Italia. Trovi i racconti e le fonti nel file
+Cento storie.html nella cartella del gioco. Con Addio o B chiudi il dialogo.
+
+SPORT
+Rallenta vicino al palazzetto, al campino di calcio o alla Botte. In singolo premi A per giocare.
+Insieme, A invita il compagno anche da lontano. Chi invita può annullare con B.
+Se il compagno accetta con A si gioca insieme a schermo intero. Se rifiuta con
+B o lascia passare 10 secondi, chi invita gioca sulla propria metà dello schermo
+e l'altro continua in moto. Vale anche per skate e inviti dai dialoghi.
+È possibile una sola attività sportiva alla volta. In singolo il tennis è
+uno contro uno e nel basket i due compagni sono gestiti dal computer.
+Scegli allenamento o torneo con la croce e A. X torna alla moto. Solo se si
+gioca insieme serve la conferma del compagno con A o X. B annulla l'uscita.
+
+CALCIO 5 CONTRO 5
+Nella mappa seleziona Montopolo - Calcio e segui il sentiero dal parcheggio.
+Vince chi arriva a 3 gol. Attacchi verso l'alto. Il portiere si muove da solo.
+In due giocate nella stessa squadra, con il cerchio verde per Niccolò e
+arancione per Lorenzo. In singolo i compagni sono gestiti dal computer.
+
+Stick sinistro / frecce    Movimento
+B / Ctrl                   Sposta il cerchio giallo tra porta e compagni
+Stick destro / WASD        Mira in porta. Su alza il tiro, giù rasoterra.
+RT                         Premi per dosare la forza, rilascia per calciare
+Spazio o Maiusc            Da tastiera tieni premuto per aumentare la forza
+A / Invio                  Contrasto da vicino, rivincita a fine partita
+X / Esc                    Ritorno alle moto vicino al campo
+
+La forza con un grilletto analogico dipende dalla pressione massima raggiunta.
+Per passare seleziona un compagno e rilascia RT. Per tirare seleziona la porta,
+mira e rilascia RT. In difesa puoi intercettare anche mettendoti sulla traiettoria.
+
+BASKET FREESTYLE 1 CONTRO 1
+Scegli D. Borghi - Freestyle 1 vs 1 sul GPS e avvicinati al campo.
+Seleziona con su e giù e conferma con A / Invio. In modalità Insieme
+l'altro giocatore continua a guidare senza ricevere un invito.
+Allenati da solo — Nessun difensore, tempo libero e conto dei canestri.
+Sfida — Gioca contro un avversario locale. Vince chi arriva a 5 punti.
+Torneo — Supera quarti, semifinale e finale con avversari sempre più forti.
+In sfida e torneo i possessi durano 12 secondi. Ogni canestro vale 1 punto,
+2 da fuori arco. A / Invio per proseguire, X / Esc per uscire.
+
+Muoviti con la leva sinistra o le frecce. RT / Maiusc per lo scatto.
+Scegli il lato della finta con la leva e cambia trick vicino al difensore.
+B / Ctrl               Crossover
+LB + B / L + Ctrl      Dietro la schiena
+RB + B / R + Ctrl      Giro in palleggio
+Y                      Step back
+Concatena fino a 3 mosse diverse per tirare e staccare da più lontano.
+Tieni A / Spazio e rilascia nella zona verde per tirare.
+Quando compare SCHIACCIA! tieni i modificatori e premi il grilletto.
+LT / F                 Schiacciata
+LB + LT / L + F        Mulino
+RB + LT / R + F        360°
+LB + RB + LT / L + R + F    Tra le gambe
+In difesa usa A / Spazio per stoppare, B / Ctrl per rubare.
+
+BASKET
+Ogni pad muove il proprio giocatore. La rimessa passa a turno a Niccolò e
+Lorenzo. B cambia bersaglio, A passa oppure carica il tiro verso il canestro.
+Rilascia sul verde. LT schiaccia sotto canestro, RT avvia il terzo tempo.
+In difesa usa A per rubare palla.
+
+TENNIS IN DOPPIO
+Stick sinistro per muoversi, stick destro per mirare. Su per il vincente, giù
+per il pallonetto. Tieni RT (acceleratore) o A per caricare e rilascia per
+servire o colpire. La forza dipende da quanto tempo tieni premuto. Anche il
+compagno può intervenire se raggiunge il cerchio. In torneo il servizio ruota
+a ogni game e si conserva al cambio di partita.
+
+SKATE IN GIARDINO
+Da fermo nel cortile di casa premi RB per invitare il compagno. Puoi anche
+avvicinarti alla tettoia sulla destra. Il compagno accetta con A o rifiuta con B.
+Entrambi giocate sullo stesso half-pipe, ognuno nella propria corsia.
+L'obiettivo comune è 2.000 punti. Potete continuare dopo averlo raggiunto.
+
+Usa la croce direzionale oppure lo stick sinistro. Torna al centro fra i gesti.
+1. Da fermo dai due colpi verso destra o due verso sinistra, a circa mezzo
+   secondo di distanza. Sul piano il piede spinge nella direzione scelta.
+2. Appena inizia la curva premi su per distenderti e guadagnare velocità.
+3. Quando compare TRICK premi un comando della lista. Per la prima prova usa A.
+4. Appena scendi sulla curva premi giù per pompare. Al lato opposto premi
+   di nuovo su. Se perdi velocità puoi sempre spingere ancora sul piano.
+
+A         Rock to Fakie    120 pt    Appoggia la tavola sul bordo e torna indietro
+B         Kickturn         100 pt    Inverte la direzione con una rotazione di 180°
+Y         Indy Grab        170 pt    Afferra la tavola in aria
+LB + A    Kickflip         260 pt    La tavola gira sotto i piedi
+RB + B    360 Air          300 pt    Giro completo in aria
+
+Per le combinazioni tieni premuto il dorsale prima di premere A o B.
+Grab, Kickflip e 360 richiedono progressivamente più velocità.
+I punti arrivano al rientro. Cambiare trick a ogni bordo aumenta il
+moltiplicatore fino a x5. X propone il ritorno alle moto, l'altro conferma
+con A o X. Il miglior punteggio della coppia viene salvato all'uscita.

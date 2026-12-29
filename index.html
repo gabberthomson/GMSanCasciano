@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Gran Moto San Casciano</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:white;background:#060b13;font-family:Arial,sans-serif}
+main{width:min(100vw,177.7778vh);aspect-ratio:16/9;position:absolute;inset:0;margin:auto;overflow:hidden;container-type:inline-size}
+canvas,video,section{width:100%;height:100%;position:absolute;inset:0;border:0;outline:0}
+section{display:flex;flex-direction:column;justify-content:space-between;padding:4cqw;background:linear-gradient(#060914ba,transparent 38%,transparent 55%,#040916f5),url(CorsaGM.png) center/cover}
+h1{font:italic 1000 7cqw/.85 Arial,sans-serif;margin:0;letter-spacing:-.4cqw;text-shadow:0 .4cqw 1cqw #080d1a}
+h1 span{display:block;color:#ffca53;font-size:3cqw;letter-spacing:.14cqw;line-height:1.45}
+footer{display:flex;align-items:center;gap:2cqw}button{background:#ffca53;border:none;color:#101319;font:bold italic 2cqw Arial;padding:1.2cqw 3cqw;cursor:pointer;transform:skew(-8deg)}
+button:hover,button:focus{background:white}p{font-size:1.42cqw;line-height:1.5;margin:0}progress{width:30%;accent-color:#ffc348}
+video{background:black} [hidden]{display:none}
+</style>
+<main id="stage">
+<canvas id="game" tabindex="0" width="1280" height="720"></canvas>
+<section id="poster">
+<h1>GRAN MOTO<span>SAN CASCIANO</span></h1>
+<footer><button id="go">GIOCA</button><progress hidden id="bar" max="1"></progress>
+<p id="info">Gioca da solo con tastiera o controller.<br>Insieme sullo stesso schermo con due controller. Premi un tasto su ciascuno.</p></footer>
+</section>
+<video id="film" hidden playsinline preload="none"></video>
+</main>
+<script src="Build/parts.js"></script>
+<script src="Build/ExportWeb.loader.js"></script>
+<script>
+const $=id=>document.getElementById(id),game=$("game"),go=$("go"),film=$("film"),info=$("info"),bar=$("bar");
+let ready=false,ended=false,failed=false,started=false;
+function reveal(){if(ready&&ended&&!failed){$("poster").hidden=true;game.focus()}}
+window.gmReady=()=>{ready=true;reveal()};
+function end(){if(ended)return;film.hidden=true;setTimeout(()=>{ended=true;reveal()},1300)}
+function fail(e){failed=true;console.error(e);bar.hidden=true;info.textContent="Caricamento non riuscito. "+String(e.message||e).slice(0,170);go.textContent="RIPROVA";go.hidden=false;go.onclick=()=>location.reload()}
+go.onclick=async()=>{
+ if(started)return;started=true;go.hidden=true;bar.hidden=false;film.hidden=false;film.onended=end;film.onerror=end;film.src="Intro.mp4";film.play().catch(end);
+ info.textContent="Caricamento di San Casciano…";
+ try{
+ let done=0,total=Object.values(gmFiles).flat().reduce((s,p)=>s+p[1],0);
+ const config={};
+ await Promise.all(Object.entries(gmFiles).map(async ([name,parts])=>{
+   const blocks=await Promise.all(parts.map(async ([url,size])=>{
+    const response=await fetch(url);
+    if(!response.ok)throw Error(url+" "+response.status);
+    const block=await response.blob();
+    if(block.size!==size)throw Error("File incompleto "+url);
+    done+=size;bar.value=.8*done/total;
+    info.textContent="Caricamento  "+Math.round(done/1e6)+" / "+Math.ceil(total/1e6)+" MB";
+    return block;
+   }));
+   config[name]=URL.createObjectURL(new Blob(blocks,{type:"application/octet-stream"}));
+ }));
+ const unity=await createUnityInstance(game,{
+ ...config,cacheControl:()=>"no-store",streamingAssetsUrl:"StreamingAssets",
+ companyName:"GM",productName:"Gran Moto San Casciano",productVersion:"1.0",devicePixelRatio:1,
+ showBanner:(m,t)=>t==="error"?fail(m):console.warn(m)
+ },p=>{bar.value=.8+.2*p;info.textContent="Preparazione della città…"});
+ window.addEventListener("keydown",e=>{if(e.key==="F11"&&ready){e.preventDefault();unity.SetFullscreen(1)}});
+ }catch(e){fail(e)}
+};
+if(location.protocol==="file:"){
+ go.hidden=true;
+ info.textContent="Per giocare sul PC avvia Gioca in locale.bat dalla cartella WebGrafica. Il browser blocca i dati del gioco se apri direttamente index.html.";
+}else go.focus();
+</script>
+</html>
