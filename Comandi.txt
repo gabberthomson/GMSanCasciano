@@ -133,9 +133,33 @@ servire o colpire. La forza dipende da quanto tempo tieni premuto. Anche il
 compagno può intervenire se raggiunge il cerchio. In torneo il servizio ruota
 a ogni game e si conserva al cambio di partita.
 
+GIOCHI SUL PRATO
+Rallenta accanto alla piscina, al tappeto elastico o alla rampa.
+Premi A per accettare o B per proseguire. Con la tastiera usa Invio e B.
+
+LOTTA IN PISCINA
+Vince chi fa cadere due volte la squadra avversaria. Marco, Sofia e
+Francesco si alternano in coppia. Ogni round dura al massimo 45 secondi.
+Muoviti con lo stick sinistro o le frecce. A tenta la presa da vicino.
+Quando afferri, premi A altre tre volte e spingi verso gli avversari.
+Premi B per schivare. Se ti prendono, premi e rilascia B cinque volte
+entro due secondi. Tenere premuto il pulsante vale una sola pressione.
+In coppia P1 è sotto e muove la squadra. P2 è sopra e usa A e B.
+Se il compagno rifiuta, chi ha accettato usa entrambi i comandi.
+
+TRAMPOLINO
+Usa le frecce o lo stick sinistro per spostarti sul tappeto.
+Hai 30 secondi. Premi A poco prima di toccare il tappeto per saltare più
+in alto. Premi B in salita per un salto mortale. Atterra in tempo per
+mantenere la serie e aumentare il moltiplicatore fino a cinque.
+
+RIVINCITA IN PISCINA O SUL TRAMPOLINO
+Premi A o Invio per continuare, B per tornare alla moto sul posto.
+In due avete cinque secondi per decidere. Puoi cambiare risposta.
+Chi non risponde resta fuori. Se accetta uno solo, gioca da solo.
+
 SKATE IN GIARDINO
-Da fermo nel cortile di casa premi RB per invitare il compagno. Puoi anche
-avvicinarti alla tettoia sulla destra. Il compagno accetta con A o rifiuta con B.
+Avvicinati al bordo della rampa sul prato per iniziare.
 Entrambi giocate sullo stesso half-pipe, ognuno nella propria corsia.
 L'obiettivo comune è 2.000 punti. Potete continuare dopo averlo raggiunto.
 
