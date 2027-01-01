@@ -20,12 +20,12 @@ video{background:black} [hidden]{display:none}
 <section id="poster">
 <h1>GRAN MOTO<span>SAN CASCIANO</span></h1>
 <footer><button id="go">GIOCA</button><progress hidden id="bar" max="1"></progress>
-<p id="info">Gioca da solo con tastiera o controller.<br>Insieme sullo stesso schermo con due controller. Premi un tasto su ciascuno.</p></footer>
+<p id="info">Guida con WASD, frecce o controller.<br>Insieme sullo stesso schermo con due controller. Premi un tasto su ciascuno.</p></footer>
 </section>
 <video id="film" hidden playsinline preload="none"></video>
 </main>
-<script src="Build/parts.js"></script>
-<script src="Build/ExportWeb.loader.js"></script>
+<script src="Build/parts.js?v=wasd"></script>
+<script src="Build/ExportWeb.loader.js?v=wasd"></script>
 <script>
 const $=id=>document.getElementById(id),game=$("game"),go=$("go"),film=$("film"),info=$("info"),bar=$("bar");
 let ready=false,ended=false,failed=false,started=false;

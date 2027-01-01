@@ -2,7 +2,7 @@
 
 Premi Gioca e attiva entrambi i controller premendo un tasto su ciascuno.
 
-Dopo il video scegli Niccolò, Lorenzo o Insieme. Usa le frecce o lo stick
+Dopo il video scegli Niccolò, Lorenzo o Insieme. Usa A/D, le frecce o lo stick
 e conferma con Invio o A. Puoi anche fare clic sulla scelta.
 In pausa, Cambia giocatore o modalità riporta alla scelta e si riparte da casa.
 
@@ -13,7 +13,7 @@ rientra nel piazzale, scendi e premi Y vicino alla moto che avevi lasciato.
 La cross arriva a 120 km/h su asfalto e sterrato. Impenna prima di
 toccare un'auto per saltare. In volo tieni lo stick sinistro avanti o
 indietro per i loop, a destra o sinistra per le rotazioni orizzontali.
-Su tastiera usa le frecce. Rilascia quando la moto torna dritta.
+Su tastiera usa WASD o le frecce. Rilascia quando la moto torna dritta.
 LB o L libera le mani, RB o R stacca i piedi. Puoi combinarli.
 
 LA BOTTE / MOTO D'ACQUA
@@ -33,7 +33,8 @@ NICCOLÒ O LORENZO
 Un giocatore a schermo intero. Usa il controller o la tastiera.
 In moto usa le frecce o WASD, il mouse per la visuale e Spazio per le acrobazie.
 M apre la mappa, Y parla o rialza, Backspace torna a casa. Esc apre la pausa.
-Negli sport usa le frecce per muoverti, Invio o Spazio per A, Ctrl per B,
+Nei menu e per muoverti usa WASD o le frecce. Nel calcio e nel tennis usa le frecce per spostarti e WASD per mirare.
+Negli sport usa Invio o Spazio per A, Ctrl per B,
 X o Esc per uscire. Nel tennis mira con WASD. A basket usa Maiusc per il terzo
 tempo e F per schiacciare. Per lo skate usa R per RB, L per LB, Y per il grab.
 
@@ -148,7 +149,7 @@ In coppia P1 è sotto e muove la squadra. P2 è sopra e usa A e B.
 Se il compagno rifiuta, chi ha accettato usa entrambi i comandi.
 
 TRAMPOLINO
-Usa le frecce o lo stick sinistro per spostarti sul tappeto.
+Usa A/D, le frecce o lo stick sinistro per spostarti sul tappeto.
 Hai 30 secondi. Premi A poco prima di toccare il tappeto per saltare più
 in alto. Premi B in salita per un salto mortale. Atterra in tempo per
 mantenere la serie e aumentare il moltiplicatore fino a cinque.
